@@ -8,7 +8,7 @@ parser.add_argument('--video-path', required=True, help="Path to video with subs
 parser.add_argument('--subs-path', required=True, help="Path to subs")
 parser.add_argument('--output', default="/tmp/subs/output.mkv", help="Path to video with merged synced subs")
 parser.add_argument('--video-index', default=0, type=int, help="Index of event in subs from video")
-parser.add_argument('--subs-index', default=15, type=int, help="Index of event in provided subs")
+parser.add_argument('--subs-index', default=1, type=int, help="Index of event in provided subs")
 parser.add_argument('--track', default=2, type=int, help="Track number in MKV container")
 args = parser.parse_args()
 
